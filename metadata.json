@@ -1,0 +1,6 @@
+{
+  "name": "MIDI Controller",
+  "description": "A fully functional MIDI controller app with knobs, buttons, sliders, pads, and Wi-Fi/USB support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
